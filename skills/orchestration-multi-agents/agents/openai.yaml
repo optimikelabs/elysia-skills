@@ -1,0 +1,4 @@
+interface:
+  display_name: "Orchestration multi-agents"
+  short_description: "Coordonner des agents Codex en parallèle"
+  default_prompt: "Utilise $orchestration-multi-agents pour répartir cette mission entre plusieurs agents Codex."
